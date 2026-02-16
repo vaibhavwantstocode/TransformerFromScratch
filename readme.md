@@ -1,6 +1,6 @@
 # Assignment 1: Transformer from Scratch
 
-This project contains a from-scratch implementation of the Transformer model for Finnish-to-English machine translation, as part of the Advanced NLP course.
+This project contains a from-scratch implementation of the Transformer model for Finnish-to-English machine translation, as part of the NLP course.
 
 ## Project Structure
 
